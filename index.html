@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Andover Tree Care | Licensed Tree Removal &amp; Trimming Ham Lake MN</title>
+  <meta name="description" content="Licensed tree care in Ham Lake and Andover MN. Removal, trimming, stump grinding, EAB injections, and emergency service. Call (612) 242-5646." />
+  <meta name="theme-color" content="#1a2e1a" />
+  <link rel="canonical" href="https://andovertreecare.com/" />
+  <style>
+    :root {
+      --ink: #142016;
+      --paper: #f6f3eb;
+      --mist: #e8efe6;
+      --lime: #c5e063;
+      --lime-dark: #8fb82a;
+      --bark: #3d4f3a;
+      --muted: #5a6b58;
+      --white: #fff;
+      --radius: 14px;
+      --shadow: 0 12px 40px rgba(20, 32, 22, 0.12);
+      --max: 1100px;
+      --nav-h: 64px;
+      --dock-h: 64px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.55;
+      padding-bottom: var(--dock-h);
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: var(--lime-dark); }
+    .wrap { width: min(100% - 2rem, var(--max)); margin-inline: auto; }
+    .skip {
+      position: absolute; left: -999px; top: 0;
+      background: var(--lime); color: var(--ink); padding: .5rem 1rem; z-index: 100;
+    }
+    .skip:focus { left: 1rem; top: 1rem; }
+
+    /* Nav */
+    .nav {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(246, 243, 235, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(20, 32, 22, 0.08);
+    }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      min-height: var(--nav-h); gap: 1rem;
+    }
+    .brand {
+      font-weight: 800; letter-spacing: -0.02em; color: var(--ink);
+      text-decoration: none; font-size: 1.05rem;
+    }
+    .brand span { color: var(--lime-dark); }
+    .nav-links {
+      display: none; gap: 1.25rem; align-items: center; list-style: none; margin: 0; padding: 0;
+    }
+    .nav-links a {
+      text-decoration: none; color: var(--bark); font-weight: 600; font-size: 0.92rem;
+    }
+    .nav-links a:hover { color: var(--ink); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem;
+      border: 0; border-radius: 999px; padding: 0.75rem 1.25rem;
+      font-weight: 700; font-size: 0.95rem; text-decoration: none; cursor: pointer;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: var(--lime); color: var(--ink); }
+    .btn-primary:hover { background: #d4ea7a; }
+    .btn-dark { background: var(--ink); color: var(--paper); }
+    .btn-dark:hover { background: #243528; }
+    .btn-outline {
+      background: transparent; color: var(--ink);
+      border: 2px solid rgba(20, 32, 22, 0.18);
+    }
+    .btn-outline:hover { border-color: var(--ink); }
+    .menu-btn {
+      display: inline-flex; background: none; border: 0; padding: 0.5rem; cursor: pointer;
+    }
+    .menu-btn span {
+      display: block; width: 22px; height: 2px; background: var(--ink); margin: 5px 0;
+    }
+    .mobile-panel {
+      display: none; border-top: 1px solid rgba(20, 32, 22, 0.08);
+      padding: 0.75rem 0 1rem;
+    }
+    .mobile-panel.open { display: block; }
+    .mobile-panel a {
+      display: block; padding: 0.65rem 0; text-decoration: none;
+      color: var(--ink); font-weight: 600;
+    }
+    @media (min-width: 860px) {
+      .nav-links { display: flex; }
+      .menu-btn { display: none; }
+      .mobile-panel { display: none !important; }
+    }
+
+    /* Hero */
+    .hero {
+      padding: 2.5rem 0 3rem;
+      background:
+        radial-gradient(ellipse 80% 60% at 90% 10%, rgba(197, 224, 99, 0.35), transparent 55%),
+        linear-gradient(180deg, var(--mist), var(--paper));
+    }
+    .hero-grid {
+      display: grid; gap: 2rem;
+    }
+    @media (min-width: 900px) {
+      .hero-grid { grid-template-columns: 1.15fr 0.85fr; align-items: center; }
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      background: var(--white); border: 1px solid rgba(20, 32, 22, 0.08);
+      border-radius: 999px; padding: 0.35rem 0.75rem;
+      font-size: 0.8rem; font-weight: 700; color: var(--bark); margin-bottom: 1rem;
+    }
+    .hero h1 {
+      margin: 0 0 1rem; font-size: clamp(2rem, 5vw, 3.15rem);
+      line-height: 1.08; letter-spacing: -0.03em;
+    }
+    .hero p.lead {
+      margin: 0 0 1.5rem; font-size: 1.1rem; color: var(--muted); max-width: 38ch;
+    }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.25rem; }
+    .trust-row {
+      display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem;
+      font-size: 0.85rem; color: var(--bark); font-weight: 600;
+    }
+    .hero-card {
+      background: var(--white); border-radius: calc(var(--radius) + 4px);
+      box-shadow: var(--shadow); padding: 1.35rem; border: 1px solid rgba(20, 32, 22, 0.06);
+    }
+    .hero-card h2 { margin: 0 0 0.5rem; font-size: 1.15rem; }
+    .hero-card p { margin: 0 0 1rem; color: var(--muted); font-size: 0.95rem; }
+    .hero-card ul { margin: 0 0 1.25rem; padding-left: 1.1rem; color: var(--bark); }
+    .hero-card li { margin: 0.35rem 0; }
+
+    /* Sections */
+    section { padding: 3.25rem 0; }
+    section.alt { background: var(--mist); }
+    .section-head { max-width: 40rem; margin-bottom: 2rem; }
+    .section-head h2 {
+      margin: 0 0 0.5rem; font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+      letter-spacing: -0.02em;
+    }
+    .section-head p { margin: 0; color: var(--muted); }
+
+    .grid-3 {
+      display: grid; gap: 1rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 700px) {
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+    .card {
+      background: var(--white); border-radius: var(--radius);
+      padding: 1.25rem; border: 1px solid rgba(20, 32, 22, 0.07);
+      height: 100%;
+    }
+    .card h3 { margin: 0 0 0.4rem; font-size: 1.05rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .icon {
+      width: 42px; height: 42px; border-radius: 12px;
+      background: var(--mist); display: grid; place-items: center;
+      margin-bottom: 0.85rem; font-size: 1.2rem;
+    }
+
+    /* Pricing */
+    .price-grid {
+      display: grid; gap: 1rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 800px) {
+      .price-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    .price {
+      background: var(--white); border-radius: var(--radius);
+      padding: 1.5rem; border: 1px solid rgba(20, 32, 22, 0.08);
+      display: flex; flex-direction: column; gap: 0.75rem;
+    }
+    .price.featured {
+      border: 2px solid var(--lime-dark);
+      box-shadow: var(--shadow);
+    }
+    .price h3 { margin: 0; }
+    .price .tag {
+      align-self: flex-start; font-size: 0.75rem; font-weight: 800;
+      background: var(--lime); color: var(--ink); padding: 0.2rem 0.55rem; border-radius: 999px;
+    }
+    .price p { margin: 0; color: var(--muted); flex: 1; }
+    .price .note { font-size: 0.85rem; color: var(--bark); font-weight: 600; }
+
+    /* Reviews */
+    .reviews {
+      display: grid; gap: 1rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 800px) {
+      .reviews { grid-template-columns: repeat(2, 1fr); }
+    }
+    blockquote.review {
+      margin: 0; background: var(--white); border-radius: var(--radius);
+      padding: 1.25rem; border: 1px solid rgba(20, 32, 22, 0.07);
+    }
+    blockquote.review p { margin: 0 0 0.85rem; color: var(--ink); }
+    blockquote.review footer {
+      font-size: 0.85rem; color: var(--muted); font-weight: 600;
+    }
+
+    /* CTA band */
+    .cta-band {
+      background: var(--ink); color: var(--paper); border-radius: calc(var(--radius) + 6px);
+      padding: 2rem 1.5rem; text-align: center;
+    }
+    .cta-band h2 { margin: 0 0 0.5rem; color: var(--white); }
+    .cta-band p { margin: 0 0 1.25rem; color: rgba(246, 243, 235, 0.8); }
+    .cta-band .hero-cta { justify-content: center; }
+
+    /* Footer */
+    footer {
+      padding: 2.5rem 0 1.5rem; border-top: 1px solid rgba(20, 32, 22, 0.08);
+      background: var(--white);
+    }
+    .foot-grid {
+      display: grid; gap: 1.5rem;
+    }
+    @media (min-width: 700px) {
+      .foot-grid { grid-template-columns: 1.4fr 1fr 1fr; }
+    }
+    footer h3 { margin: 0 0 0.5rem; font-size: 0.95rem; }
+    footer p, footer a { color: var(--muted); font-size: 0.92rem; }
+    footer a { text-decoration: none; }
+    footer a:hover { color: var(--ink); }
+    .foot-bottom {
+      margin-top: 2rem; padding-top: 1rem;
+      border-top: 1px solid rgba(20, 32, 22, 0.08);
+      font-size: 0.8rem; color: var(--muted);
+    }
+
+    /* Mobile dock */
+    .dock {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 0.5rem; padding: 0.55rem 0.75rem calc(0.55rem + env(safe-area-inset-bottom));
+      background: rgba(246, 243, 235, 0.96); backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(20, 32, 22, 0.1);
+    }
+    .dock .btn { width: 100%; border-radius: 12px; padding: 0.85rem; }
+    @media (min-width: 860px) {
+      .dock { display: none; }
+      body { padding-bottom: 0; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TreeService",
+    "name": "Andover Tree Care, LLC",
+    "url": "https://andovertreecare.com/",
+    "telephone": "+16122425646",
+    "email": "brian@andovertreecare.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1540 145th Ave NE",
+      "addressLocality": "Ham Lake",
+      "addressRegion": "MN",
+      "postalCode": "55304",
+      "addressCountry": "US"
+    },
+    "areaServed": ["Andover MN", "Ham Lake MN", "Blaine MN", "Anoka County"],
+    "priceRange": "$$"
+  }
+  </script>
+</head>
+<body>
+  <div role="note" style="background:#ffd400;color:#111;text-align:center;font-weight:800;padding:.75rem 1rem;">DEMO / PITCH PROTOTYPE, NOT OFFICIAL, NOT AFFILIATED</div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">Andover <span>Tree Care</span></a>
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#areas">Areas</a></li>
+          <li><a class="btn btn-primary" href="https://app.singleops.com/accounts/andovertreecare/portal?leadform=true" target="_blank" rel="noopener noreferrer">Contact Us</a></li>
+        </ul>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" id="menuBtn" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+    <div class="wrap mobile-panel" id="mobile-menu" hidden>
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#areas">Areas</a>
+      <a href="https://app.singleops.com/accounts/andovertreecare/portal?leadform=true" target="_blank" rel="noopener noreferrer">Contact Us</a>
+      <a href="tel:+16122425646">Call (612) 242-5646</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Licensed in Andover · Ham Lake, MN</div>
+          <h1>Safe tree removal, trimming, and cleanup you can schedule today</h1>
+          <p class="lead">Local crew for diseased ash, storm damage, large oaks, stump grinding, and careful work near power lines. One clear path to request a visit.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="https://app.singleops.com/accounts/andovertreecare/portal?leadform=true" target="_blank" rel="noopener noreferrer">Contact Us</a>
+            <a class="btn btn-outline" href="tel:+16122425646">Call (612) 242-5646</a>
+          </div>
+          <div class="trust-row">
+            <span>City license on file</span>
+            <span>Emergency service available</span>
+            <span>Nextdoor Neighborhood Favorite 2024 and 2025</span>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Request a quote">
+          <h2>Need a quote or emergency help?</h2>
+          <p>Use the official office form. Your details go to Andover Tree Care, not a third party inbox we control.</p>
+          <ul>
+            <li>Tree removal and drop only</li>
+            <li>Trimming and pruning</li>
+            <li>Stump grinding</li>
+            <li>Ash tree EAB injections</li>
+          </ul>
+          <a class="btn btn-dark" style="width:100%" href="https://app.singleops.com/accounts/andovertreecare/portal?leadform=true" target="_blank" rel="noopener noreferrer">Open Contact Form</a>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>What we handle</h2>
+          <p>Practical work for homeowners around Andover, Ham Lake, and nearby Anoka County cities.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="icon" aria-hidden="true">1</div>
+            <h3>Tree removal</h3>
+            <p>Dead ash, oak wilt risks, storm leaners, and trees too close to structures. Quotes before work starts.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">2</div>
+            <h3>Trimming and pruning</h3>
+            <p>Clearance over roofs and drives, deadwood removal, and structural balance for healthier trees.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">3</div>
+            <h3>Stump grinding</h3>
+            <p>Finish the job after removal so the yard is usable again without a leftover hazard.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">4</div>
+            <h3>Ash tree injections</h3>
+            <p>Bi annual EAB treatment for ash trees that are still healthy enough to protect.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">5</div>
+            <h3>Storm and emergency</h3>
+            <p>When a limb is down or a tree fails, call. Emergency service is available.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">6</div>
+            <h3>Cleanup</h3>
+            <p>Haul away or leave wood as you prefer. Work sites are left orderly.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="pricing">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>How pricing works</h2>
+          <p>Tree work is quoted on site. Size, access, power lines, and disposal change the number. No fake package prices here.</p>
+        </div>
+        <div class="price-grid">
+          <div class="price">
+            <h3>Site visit quote</h3>
+            <p>Describe the job in the contact form or by phone. We come out, measure access and risk, then give a clear number.</p>
+            <p class="note">Best for most home jobs</p>
+            <a class="btn btn-outline" href="https://app.singleops.com/accounts/andovertreecare/portal?leadform=true" target="_blank" rel="noopener noreferrer">Request a quote</a>
+          </div>
+          <div class="price featured">
+            <span class="tag">Most used</span>
+            <h3>Removal or trim</h3>
+            <p>Full removal, sectional take down, or pruning with cleanup options. Price depends on height, lean, and yard access.</p>
+            <p class="note">Written scope before work</p>
+            <a class="btn btn-primary" href="https://app.singleops.com/accounts/andovertreecare/portal?leadform=true" target="_blank" rel="noopener noreferrer">Contact Us</a>
+          </div>
+          <div class="price">
+            <h3>Emergency call</h3>
+            <p>Storm damage and hazardous trees. Call first when something is on a roof, driveway, or line.</p>
+            <p class="note">(612) 242-5646</p>
+            <a class="btn btn-outline" href="tel:+16122425646">Call now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>What customers say</h2>
+          <p>Quotes below are from published neighbor posts and the existing business site. No invented reviews.</p>
+        </div>
+        <div class="reviews">
+          <blockquote class="review">
+            <p>“I knew I best not cut down this tree. These guys are true pro’s.”</p>
+            <footer>— Joseph P., Ham Lake, MN</footer>
+          </blockquote>
+          <blockquote class="review">
+            <p>“They were wonderful to work with and came in the middle of the 3 quotes I received. They were able to work within my timeframe and provided more services than the other 2 companies I got quotes from. Highly recommend.”</p>
+            <footer>— S. W., Minneapolis</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="videos">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>See the crew at work</h2>
+          <p>Real videos from the business YouTube channel. <a href="https://youtube.com/@andovertreecare" target="_blank" rel="noopener noreferrer">youtube.com/@andovertreecare</a></p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div style="position:relative;padding-top:56.25%"><iframe style="position:absolute;top:0;left:0;width:100%;height:100%;border:0" src="https://www.youtube.com/embed/KXTkJp13WaQ" title="Crane Removal of Backyard Ash Trees-Minnesota" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+            <h3>Crane Removal of Backyard Ash Trees-Minnesota</h3>
+            <p>1 minute 22 seconds</p>
+          </article>
+          <article class="card">
+            <div style="position:relative;padding-top:56.25%"><iframe style="position:absolute;top:0;left:0;width:100%;height:100%;border:0" src="https://www.youtube.com/embed/K4JApc7tJHs" title="Cat Rescue in Ham Lake, MN" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+            <h3>Cat Rescue in Ham Lake, MN</h3>
+            <p>4 minutes 16 seconds</p>
+          </article>
+          <article class="card">
+            <div style="position:relative;padding-top:56.25%"><iframe style="position:absolute;top:0;left:0;width:100%;height:100%;border:0" src="https://www.youtube.com/embed/6v79uaM9rwg" title="Emergency Tree Removal from House in Coon Rapids, Minnesota" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+            <h3>Emergency Tree Removal from House in Coon Rapids, Minnesota</h3>
+            <p>59 seconds</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="areas">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Where we work</h2>
+          <p>Based in Ham Lake. Regular work across Andover and nearby Anoka County communities.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card"><h3>Ham Lake</h3><p>Home base. Fast response for local jobs and storm calls.</p></article>
+          <article class="card"><h3>Andover</h3><p>Licensed on the City of Andover tree care list for removal and pruning.</p></article>
+          <article class="card"><h3>Nearby cities</h3><p>Blaine, Lino Lakes, Anoka, and surrounding yards when access and schedule fit.</p></article>
+        </div>
+        <div style="margin-top:2rem">
+          <div class="cta-band">
+            <h2>Ready for a real quote?</h2>
+            <p>Open the office contact form or call the crew direct.</p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="https://app.singleops.com/accounts/andovertreecare/portal?leadform=true" target="_blank" rel="noopener noreferrer">Contact Us</a>
+              <a class="btn btn-outline" style="border-color:rgba(246,243,235,0.35);color:var(--paper)" href="tel:+16122425646">Call (612) 242-5646</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-grid">
+      <div>
+        <h3>Andover Tree Care, LLC</h3>
+        <p>1540 145th Ave NE<br />Ham Lake, MN 55304</p>
+        <p><a href="tel:+16122425646">(612) 242-5646</a></p>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <p><a href="https://andovertreecare.com/" target="_blank" rel="noopener noreferrer">Current website</a></p>
+        <p><a href="https://www.facebook.com/andovertreecare" target="_blank" rel="noopener noreferrer">Facebook</a></p>
+        <p><a href="https://app.singleops.com/accounts/andovertreecare/portal?leadform=true" target="_blank" rel="noopener noreferrer">Contact form</a></p>
+      </div>
+      <div>
+        <h3>Notes</h3>
+        <p>This rebuild is a conversion focused marketing page. Booking and lead capture use the company SingleOps form.</p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">
+      <p>© <span id="y"></span> Andover Tree Care, LLC. Licensed tree care company serving Ham Lake and Andover, MN.</p>
+      <p><strong>DEMO / PITCH PROTOTYPE, NOT OFFICIAL, NOT AFFILIATED.</strong> This is a demo page for review only. It is not the official Andover Tree Care website.</p>
+    </div>
+  </footer>
+
+  <div class="dock" role="navigation" aria-label="Quick contact">
+    <a class="btn btn-outline" href="tel:+16122425646">Call</a>
+    <a class="btn btn-primary" href="https://app.singleops.com/accounts/andovertreecare/portal?leadform=true" target="_blank" rel="noopener noreferrer">Contact Us</a>
+  </div>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+    const btn = document.getElementById('menuBtn');
+    const panel = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => {
+      const open = panel.classList.toggle('open');
+      panel.hidden = !open;
+      btn.setAttribute('aria-expanded', String(open));
+    });
+    panel.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      panel.classList.remove('open');
+      panel.hidden = true;
+      btn.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
+</body>
+</html>
