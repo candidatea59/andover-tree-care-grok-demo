@@ -8,15 +8,16 @@
   <meta name="description" content="DEMO pitch prototype, not official and not affiliated. Tree Removal Service, serving Andover, MN and surrounding cities. Emergency Service Available. Open 24 hours every day. Call 612 242 5646." />
   <meta name="robots" content="noindex, nofollow" />
   <meta name="referrer" content="no-referrer" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https://andovertreecare.com; media-src https://andovertreecare.com; frame-src https://www.youtube-nocookie.com https://www.google.com; style-src 'sha256-nr27kX7lwoSL8NdG5nQdHhiNw3h6O7em3LeMbOL8LSM='; style-src-attr 'none'; script-src 'sha256-bXd/VzIWNBD1AkrKVGsyhPtOhnQpRZkBGv5FJ6BfcQQ=' 'sha256-AzbNhkqar24rSZJHf3CTHrywivIVxQeekHdl6nnXaw8='; script-src-attr 'none'; font-src 'none'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; upgrade-insecure-requests" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'none'; frame-src https://www.youtube-nocookie.com https://www.google.com; style-src 'sha256-kf/+fKdheSImsnLQmet7IxvgKaakaOfI5sKR4J93AXM='; style-src-attr 'none'; script-src 'sha256-AzbNhkqar24rSZJHf3CTHrywivIVxQeekHdl6nnXaw8='; script-src-attr 'none'; font-src 'none'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; upgrade-insecure-requests" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="DEMO, NOT OFFICIAL: Andover Tree Care pitch prototype" />
   <meta property="og:description" content="DEMO pitch prototype, not official and not affiliated. Tree Removal Service, serving Andover, MN and surrounding cities. Emergency Service Available. Open 24 hours every day." />
-  <meta property="og:image" content="https://andovertreecare.com/wp-content/uploads/2022/09/Andover-Tree-Crane-Removal.jpg" />
+  <meta property="og:image" content="assets/Andover-Tree-Crane-Removal.webp" />
   <meta property="og:image:alt" content="Crane tree removal by Andover Tree Care" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="DEMO, NOT OFFICIAL: Andover Tree Care pitch prototype" />
   <meta name="twitter:description" content="DEMO pitch prototype, not official and not affiliated. Tree Removal Service, serving Andover, MN and surrounding cities. Emergency Service Available. Open 24 hours every day." />
+  <link rel="preload" as="image" href="assets/Andover-Tree-Crane-Removal.webp" fetchpriority="high" />
   <meta name="theme-color" content="#1a2e1a" />
   <style>
     :root {
@@ -319,6 +320,8 @@
     .rating-big { font-size: 3rem; line-height: 1; font-weight: 900; margin: 0.5rem 0; }
     .embed-load { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #142016; color: #f6f3eb; font: inherit; font-weight: 800; cursor: pointer; padding: 1rem; }
     .embed-load:hover { background: #243528; }
+    .hero-video .embed-load { padding: 0; }
+    .hero-video .embed-load img { width: 100%; height: 100%; object-fit: cover; }
     .map-frame { position: relative; min-height: 340px; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); background: var(--mist); }
     .map-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
     .details-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.65rem; font-weight: 600; }
@@ -361,7 +364,7 @@
   <header class="nav">
     <div class="wrap nav-inner">
       <a class="brand" href="#top" aria-label="Andover Tree Care home">
-        <img src="https://andovertreecare.com/wp-content/uploads/2023/12/atc-shirt-logo-for-gang-sheet-e1708143194442.png" alt="" width="44" height="44" decoding="async" />
+        
         Andover <span>Tree Care</span>
       </a>
       <nav aria-label="Primary">
@@ -409,7 +412,7 @@
           </div>
         </div>
         <aside class="hero-card" aria-label="Emergency help">
-          <a class="hero-video" href="https://maps.app.goo.gl/Wc3m6eAMoN6VzA2G7" target="_blank" rel="noopener noreferrer" aria-label="Watch the main Andover Tree Care video on Google Maps"><img src="https://andovertreecare.com/wp-content/uploads/2022/09/Andover-Tree-Crane-Removal.jpg" alt="Crane removing a tree for Andover Tree Care" width="480" height="320" decoding="async" loading="eager" fetchpriority="high" /><span class="play-badge">▶ Watch main video</span></a>
+          <div class="hero-video video-frame"><button class="embed-load" type="button" data-youtube-id="KXTkJp13WaQ" data-title="Crane Removal of Backyard Ash Trees-Minnesota" aria-label="Play main video: Crane Removal of Backyard Ash Trees-Minnesota"><img src="assets/Andover-Tree-Crane-Removal.webp" alt="Crane removing a tree for Andover Tree Care" width="960" height="640" decoding="async" loading="eager" fetchpriority="high" /><span class="play-badge">&#9654; Watch main video</span></button></div>
           <h2>24/7 EMERGENCY SERVICE</h2>
           <p>Emergency Service Available. Open 24 hours every day.</p>
           <a class="btn btn-dark btn-full" href="tel:6122425646">Call now 612-242-5646</a>
@@ -432,32 +435,32 @@
         </div>
         <div class="grid-3">
           <article class="card">
-            <img src="https://andovertreecare.com/wp-content/uploads/2022/09/tree-removal-andover.jpg" alt="Tree removal work in Andover, Minnesota" width="400" height="260" decoding="async" loading="lazy" />
+            <img src="assets/tree-removal-andover.webp" alt="Tree removal work in Andover, Minnesota" width="400" height="260" decoding="async" loading="lazy" />
             <h3>Tree removal</h3>
             <p>Every tree project is unique. Please fill out the form and we'll get in-touch with you to discuss your project.</p>
           </article>
           <article class="card">
-            <img src="https://andovertreecare.com/wp-content/uploads/2022/12/lift.jpg" alt="Worker in a lift basket cutting tree branches" width="400" height="260" decoding="async" loading="lazy" />
+            <img src="assets/lift.webp" alt="Worker in a lift basket cutting tree branches" width="400" height="260" decoding="async" loading="lazy" />
             <h3>Trimming and pruning</h3>
             <p>We'll eliminate dead branches, provide clearance over your structures/driveway/walk-way and create good structural balance in your trees for an aesthetically pleasing environment.</p>
           </article>
           <article class="card">
-            <img src="https://andovertreecare.com/wp-content/uploads/2022/12/20220515_102933.jpg" alt="Andover Tree Care job photo dated May 15, 2022" width="400" height="260" decoding="async" loading="lazy" />
+            <img src="assets/20220515_102933.webp" alt="Andover Tree Care job photo dated May 15, 2022" width="400" height="260" decoding="async" loading="lazy" />
             <h3>Stump grinding</h3>
             <p>Stump grinding, thorough clean-up and topping with topsoil and grass seed for a finished product as if the tree never existed.</p>
           </article>
           <article class="card">
-            <img src="https://andovertreecare.com/wp-content/uploads/2022/09/tree-andover.jpg" alt="Tree in Andover, Minnesota" width="400" height="260" decoding="async" loading="lazy" />
+            <img src="assets/tree-andover.webp" alt="Tree in Andover, Minnesota" width="400" height="260" decoding="async" loading="lazy" />
             <h3>Ash tree injections</h3>
             <p>If you have an ash tree that hasn't been compromised yet by the Emerald Ash Borer we would love to help you maintain it with bi-annual injections.</p>
           </article>
           <article class="card">
-            <img src="https://andovertreecare.com/wp-content/uploads/2022/09/tree-over-pool-andover-mn.jpg" alt="Tree work over a pool in Andover, Minnesota" width="400" height="260" decoding="async" loading="lazy" />
+            <img src="assets/tree-over-pool-andover-mn.webp" alt="Tree work over a pool in Andover, Minnesota" width="400" height="260" decoding="async" loading="lazy" />
             <h3>Storm and emergency help</h3>
             <p>Emergency Service Available. Open 24 hours every day. 24/7 EMERGENCY SERVICE.</p>
           </article>
           <article class="card">
-            <img src="https://andovertreecare.com/wp-content/uploads/2022/12/20220804_090328.jpg" alt="Andover Tree Care job photo dated August 4, 2022" width="400" height="260" decoding="async" loading="lazy" />
+            <img src="assets/20220804_090328.webp" alt="Andover Tree Care job photo dated August 4, 2022" width="400" height="260" decoding="async" loading="lazy" />
             <h3>Red carpet service</h3>
             <p>Easy on your yard, easy on your wallet. Red carpet service with ground protection mats, turf-friendly equipment. A "chop 'n drop" option for customers who want to save money by doing their own clean-up.</p>
           </article>
@@ -479,11 +482,11 @@
         </ul>
         <div class="grid-2 mt-150">
           <article class="card">
-            <img src="https://andovertreecare.com/wp-content/uploads/2024/08/Merloandover.jpg" alt="Merlo roto telehandler with grapple saw holding tree material" width="520" height="340" decoding="async" loading="lazy" />
+            <img src="assets/Merloandover.webp" alt="Merlo roto telehandler with grapple saw holding tree material" width="520" height="340" decoding="async" loading="lazy" />
             <h3>Roto telehandler with grapple saw</h3>
           </article>
           <article class="card">
-            <img src="https://andovertreecare.com/wp-content/uploads/2022/12/Crane.jpg" alt="Crane used for Andover Tree Care tree removal work" width="520" height="340" decoding="async" loading="lazy" />
+            <img src="assets/Crane.webp" alt="Crane used for Andover Tree Care tree removal work" width="520" height="340" decoding="async" loading="lazy" />
             <h3>Crane lifting a tree</h3>
           </article>
         </div>
@@ -512,31 +515,28 @@
         </div>
         <div class="gallery-grid">
           <figure>
-            <img src="https://andovertreecare.com/wp-content/uploads/2022/12/20220531_185931.jpg" alt="Andover Tree Care job photo dated May 31, 2022" width="300" height="160" loading="lazy" decoding="async" />
+            <img src="assets/20220531_185931.webp" alt="Andover Tree Care job photo dated May 31, 2022" width="300" height="160" loading="lazy" decoding="async" />
           </figure>
           <figure>
-            <img src="https://andovertreecare.com/wp-content/uploads/2022/12/20221015_132306.jpg" alt="Andover Tree Care job photo dated October 15, 2022" width="300" height="160" loading="lazy" decoding="async" />
+            <img src="assets/20221015_132306.webp" alt="Andover Tree Care job photo dated October 15, 2022" width="300" height="160" loading="lazy" decoding="async" />
           </figure>
           <figure>
-            <img src="https://andovertreecare.com/wp-content/uploads/2022/12/20220829_164652.jpg" alt="Andover Tree Care job photo dated August 29, 2022" width="300" height="160" loading="lazy" decoding="async" />
+            <img src="assets/20220829_164652.webp" alt="Andover Tree Care job photo dated August 29, 2022" width="300" height="160" loading="lazy" decoding="async" />
           </figure>
           <figure>
-            <img src="https://andovertreecare.com/wp-content/uploads/2022/12/281832057_1173467026819779_757519476666347952_n.jpg" alt="Andover Tree Care social gallery job photo from 2022" width="300" height="160" loading="lazy" decoding="async" />
+            <img src="assets/281832057_1173467026819779_757519476666347952_n.webp" alt="Andover Tree Care social gallery job photo from 2022" width="300" height="160" loading="lazy" decoding="async" />
           </figure>
           <figure>
-            <img src="https://andovertreecare.com/wp-content/uploads/2022/12/20220627_171218.jpg" alt="Andover Tree Care job photo dated June 27, 2022" width="300" height="160" loading="lazy" decoding="async" />
+            <img src="assets/20220627_171218.webp" alt="Andover Tree Care job photo dated June 27, 2022" width="300" height="160" loading="lazy" decoding="async" />
           </figure>
           <figure>
-            <img src="https://andovertreecare.com/wp-content/uploads/2022/12/20220603_192605.jpg" alt="Andover Tree Care job photo dated June 3, 2022" width="300" height="160" loading="lazy" decoding="async" />
+            <img src="assets/20220603_192605.webp" alt="Andover Tree Care job photo dated June 3, 2022" width="300" height="160" loading="lazy" decoding="async" />
           </figure>
           <figure>
-            <img src="https://andovertreecare.com/wp-content/uploads/2023/03/oakclimbing.jpg" alt="Worker climbing an oak tree" width="300" height="160" loading="lazy" decoding="async" />
+            <img src="assets/oakclimbing.webp" alt="Worker climbing an oak tree" width="300" height="160" loading="lazy" decoding="async" />
           </figure>
           <figure>
-            <img src="https://andovertreecare.com/wp-content/uploads/2022/09/tree-hinge.jpg" alt="Hinge cut in a tree trunk during removal" width="300" height="160" loading="lazy" decoding="async" />
-          </figure>
-          <figure>
-            <img src="https://andovertreecare.com/wp-content/uploads/2022/12/lift-1.jpg" alt="Lift used for Andover Tree Care tree trimming work" width="300" height="160" loading="lazy" decoding="async" />
+            <img src="assets/tree-hinge.webp" alt="Hinge cut in a tree trunk during removal" width="300" height="160" loading="lazy" decoding="async" />
           </figure>
         </div>
         <p class="mt-125-note">
@@ -566,14 +566,6 @@
           </article>
           <article class="card">
             <div class="video-frame">
-              <button class="embed-load" type="button" data-youtube-id="KXTkJp13WaQ" data-title="Crane Removal of Backyard Ash Trees-Minnesota" aria-label="Play video: Crane Removal of Backyard Ash Trees-Minnesota">▶ Play video<br />Crane Removal of Backyard Ash Trees-Minnesota</button>
-            </div>
-            <h3>Crane Removal of Backyard Ash Trees-Minnesota</h3>
-            <p>1:22</p>
-            <p class="video-fallback"><a href="https://www.youtube.com/watch?v=KXTkJp13WaQ" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
-          </article>
-          <article class="card">
-            <div class="video-frame">
               <button class="embed-load" type="button" data-youtube-id="K4JApc7tJHs" data-title="Cat Rescue in Ham Lake, MN" aria-label="Play video: Cat Rescue in Ham Lake, MN">▶ Play video<br />Cat Rescue in Ham Lake, MN</button>
             </div>
             <h3>Cat Rescue in Ham Lake, MN</h3>
@@ -582,16 +574,6 @@
           </article>
         </div>
         <div class="grid-2 mt-150">
-          <article class="card">
-            <div class="video-frame">
-              <video controls preload="metadata" playsinline webkit-playsinline poster="https://andovertreecare.com/wp-content/uploads/2022/12/20221021_124621.jpg" title="Andover Tree Care job video, 24 seconds" aria-label="Andover Tree Care job video, 24 seconds">
-                <source src="https://andovertreecare.com/wp-content/uploads/2022/12/20220515_164047.mp4" type="video/mp4" />
-                Your browser does not support the video tag. <a href="https://andovertreecare.com/wp-content/uploads/2022/12/20220515_164047.mp4">Open the video file</a>.
-              </video>
-            </div>
-            <h3>Job video</h3><p>24 seconds</p>
-            <p class="video-fallback"><a href="https://andovertreecare.com/wp-content/uploads/2022/12/20220515_164047.mp4">Open the video file</a></p>
-          </article>
           <article class="card">
             <h3>More videos on Google Maps and Facebook</h3>
             <p class="mt-075">
@@ -617,7 +599,6 @@
             <p><strong>44 Google reviews</strong></p>
             <p>Andover Tree Care, LLC<br />Ham Lake, MN<br />Open 24 hours every day<br />612-242-5646</p>
             <p><a class="btn btn-primary" href="https://www.google.com/maps/place/Andover+Tree+Care,+LLC/@45.2247885,-93.266198,10z/data=!3m1!4b1!4m6!3m5!1s0xce9f71392104ec3:0x3fda183c203815a7!8m2!3d45.2247885!4d-93.266198!16s%2Fg%2F11qh96txd8" target="_blank" rel="noopener noreferrer">Read reviews on Google Maps</a></p>
-            <p><a class="btn btn-outline" href="https://maps.app.goo.gl/Wc3m6eAMoN6VzA2G7" target="_blank" rel="noopener noreferrer">Watch main video</a></p>
           </article>
           <div class="map-frame">
             <button class="embed-load" type="button" data-map-embed="true" aria-label="Load Google Map for Andover Tree Care in Ham Lake, Minnesota">Tap to load Google Map<br />Ham Lake, MN</button>
@@ -712,7 +693,7 @@
     </div>
     <div class="wrap foot-bottom">
       <p>Demo page only. Not affiliated with Andover Tree Care, LLC.</p>
-      <p>Photos load from andovertreecare.com. YouTube and Google Maps load only after you tap play or load map. Booking opens the business booking page.</p>
+      <p>Photos from Andover Tree Care jobs. YouTube and Google Maps load only after you tap play or load map. Booking opens the business booking page.</p>
       <p><strong>DEMO / PITCH PROTOTYPE, NOT OFFICIAL, NOT AFFILIATED.</strong> This is a demo page for review only. It is not the official Andover Tree Care website.</p>
     </div>
   </footer>
